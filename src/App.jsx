@@ -63,7 +63,7 @@ export default function App() {
     <div className="app-container">
       <header className="app-header">
         <img
-          src="/PintOfMiilkLogo.jpg"
+          src={`${import.meta.env.BASE_URL}PintOfMiilkLogo.jpg`}
           alt="Pint of Miilk Logo"
           className="app-logo"
         />
@@ -155,3 +155,9 @@ export default function App() {
     </div>
   );
 }
+
+
+// npm run build
+// npm run deploy
+
+// npm run deploy
