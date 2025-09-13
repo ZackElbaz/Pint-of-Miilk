@@ -1,0 +1,14 @@
+/* src/index.css */
+* { box-sizing: border-box; }
+
+html, body, #root {
+  height: 100%;
+  margin: 0;
+}
+
+body {
+  font-family: Inter, system-ui, Avenir, Helvetica, Arial, sans-serif;
+}
+
+/* Let the app manage layout; no body flex-centering */
+button { font: inherit; }
